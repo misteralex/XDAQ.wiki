@@ -24,15 +24,25 @@ and build your XDAQ environment.
 
 More details about Ubuntu GNU/Linux installation support are also available at [www.embeddedrevolution.info > XDAQ > Ubuntu](http://goo.gl/OOnqUK)
 
-I checked XDAQ over **Ubuntu 15.10 Wily** release ([ubuntu-15.10-desktop-i386.iso (32-bit PC i386 image)](http://releases.ubuntu.com/15.10/ubuntu-15.10-desktop-i386.iso) but please let me know how it works over other versions. Otherwise get a Linux Ubuntu image online (e.g. from [OS Boxes](http://embeddedrevolution.info/p/xdaq-ubunut-gnulinux.html)) and install it through your favorite virtual environment (e.g. VMware, VirtualBox). 
+I checked XDAQ over following **Ubuntu** releases
+
+**2.1** [Minimal iso image - Ubuntu GNU/Linux 15.10 (Wily) (32-bit)](https://help.ubuntu.com/community/Installation/MinimalCD) [Ubuntu 15.10 "Wily Werewolf", 34MB mini.iso](http://archive.ubuntu.com/ubuntu/dists/wily/main/installer-i386/current/images/netboot/mini.iso)
+
+**2.2** [Desktop image - Ubuntu GNU/Linux 15.10 (Wily) (32-bit)](http://releases.ubuntu.com/15.10/) [ubuntu-15.10-desktop-i386.iso (32-bit PC i386 image)](http://releases.ubuntu.com/15.10/ubuntu-15.10-desktop-i386.iso)
+
+**2.3** [Desktop image - Ubuntu GNU/Linux 15.04 (Vivid) (32-bit)](http://goo.gl/Mxz39p) 
+
+**2.4** [Desktop image - Ubuntu GNU/Linux 14.04.3 (Trust Tahr) (32-bit)](http://goo.gl/Mxz39p)
+
+Please let me know how it works over other versions. Otherwise get a Linux Ubuntu image online (e.g. from [OS Boxes](http://embeddedrevolution.info/p/xdaq-ubunut-gnulinux.html)) and install it through your favorite virtual environment (e.g. VMware, VirtualBox). 
 
 **3. Design an Ubuntu virtual appliance**.
 
-**3.1** Start VMware Player and setup a new virtual host from Ubuntu image (e.g. MS Windows > C:\UBUNTU_15_10\ubuntu-15.10-desktop-i386.iso).
+**3.1** Start VMware Player and setup a new virtual host from Ubuntu image (e.g. MS Windows > C:\UBUNTU_15_10\mini.iso).
  
-**3.2** Create a virtual Ubuntu host from VMware Player > Player > File > New Virtual Machine... > New Virtual Machine Wizard > Install disc image (iso) > Select "ubuntu-15.10-desktop-i386.iso" > Personalize Linux > (i.e. _user name, password_) > Virtual machine name (e.g. Ubuntu 15.10), Location (e.g. C:\UBUNTU_15_10). Then finalize wizard process following default options.
+**3.2** Create a virtual Ubuntu host from VMware Player > Player > File > New Virtual Machine... > New Virtual Machine Wizard > Install disc image (iso) > Select "mini.iso". Then finalize wizard process following default options.
 
-Finally restart your new Ubuntu virtual host, access as user (e.g. arduinodev) and open a **Terminal**.
+Finally restart your new Ubuntu virtual host, access as user (e.g. _arduinodev_) and open a **Terminal**.
  
 **4.** **Install XDAQ**. First of all check standard Git tool <git> or install the package as Superuser
 
