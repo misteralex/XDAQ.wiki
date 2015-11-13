@@ -26,7 +26,11 @@ More details about Ubuntu GNU/Linux installation support are also available at [
 
 I checked XDAQ over **Ubuntu 15.10 Wily** release ([ubuntu-15.10-desktop-i386.iso (32-bit PC i386 image)](http://releases.ubuntu.com/15.10/ubuntu-15.10-desktop-i386.iso) but please let me know how it works over other versions. Otherwise get a Linux Ubuntu image online (e.g. from [OS Boxes](http://embeddedrevolution.info/p/xdaq-ubunut-gnulinux.html)) and install it through your favorite virtual environment (e.g. VMware, VirtualBox). 
 
-**3. Design an Ubuntu virtual appliance**. Start VMware Player and setup a new virtual host from Ubuntu image (e.g. MS Windows > C:\UBUNTU_15_10\ubuntu-15.10-desktop-i386.iso). Create a virtual Ubuntu host from VMware Player > Player > File > New Virtual Machine... > New Virtual Machine Wizard > Install disc image (iso) > Select "ubuntu-15.10-desktop-i386.iso" > Personalize Linux > (i.e. _user name, password_) > Virtual machine name (e.g. Ubuntu 15.10), Location (e.g. C:\UBUNTU_15_04). Then finalize wizard process following default options.
+**3. Design an Ubuntu virtual appliance**.
+
+**3.1** Start VMware Player and setup a new virtual host from Ubuntu image (e.g. MS Windows > C:\UBUNTU_15_10\ubuntu-15.10-desktop-i386.iso).
+ 
+**3.2** Create a virtual Ubuntu host from VMware Player > Player > File > New Virtual Machine... > New Virtual Machine Wizard > Install disc image (iso) > Select "ubuntu-15.10-desktop-i386.iso" > Personalize Linux > (i.e. _user name, password_) > Virtual machine name (e.g. Ubuntu 15.10), Location (e.g. C:\UBUNTU_15_10). Then finalize wizard process following default options.
 
 Finally restart your new Ubuntu virtual host, access as user (e.g. arduinodev) and open a **Terminal**.
  
@@ -81,17 +85,17 @@ Then install XDAQ from GitHub
 
     git clone git://github.com/misteralex/XDAQ
 
-**3.** Execute XDAQStarter: as XDAQ user (e.g. arduinodev) or install Arduino IDE and related tools
+**3.** Execute **XDAQStarter**: as XDAQ user (e.g. arduinodev) **or** install directly Arduino IDE and related tools 
     
     cd XDAQ
     ./XDAQStarter
 
-**4.** **Install Arduino IDE**
+**3.1** **Install Arduino IDE**
 
     cd XDAQ/Tools
     sudo ./xdaq-setup-arduino.sh -install
 
-**5.** **Install Eclipse**
+**3.2** **Install Eclipse**
 
     cd XDAQ/Tools
     sudo ./xdaq-setup-eclipse.sh -install
